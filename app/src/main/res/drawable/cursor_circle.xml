@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+
+    <!-- 緑の光彩（strokeWidth=12 → 半径24ならキャンバス内に収まる） -->
+    <path
+        android:pathData="M32,8 A24,24 0 1,1 31.999,8"
+        android:strokeColor="#8033FF33"
+        android:strokeWidth="12"
+        android:fillColor="#00000000" />
+
+    <!-- 中心の白い円（細く） -->
+    <path
+        android:pathData="M32,8 A24,24 0 1,1 31.999,8"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="4"
+        android:fillColor="#00000000" />
+</vector>

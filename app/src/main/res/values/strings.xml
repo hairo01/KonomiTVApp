@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">KonomiTVApp</string>
+
+    <string name="use_this_url">%1$d. のURLを使う</string>
+</resources>
